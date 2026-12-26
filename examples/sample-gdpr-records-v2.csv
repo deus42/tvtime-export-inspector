@@ -1,0 +1,12 @@
+key,s_id,series_name,s_no,ep_no,season_number,episode_number,created_at,bulk_type,is_followed,is_for_later,is_archived
+user-series-100001,100001,Harbor Lights,,,,,2024-01-03 19:00:00,,true,false,false
+watch-episode-100001-1-1,100001,Harbor Lights,1,1,,,2024-01-05 20:10:00,,,,
+watch-episode-100001-1-2,100001,Harbor Lights,1,2,,,2024-01-06 21:00:00,,,,
+watch-episode-100001-1-3,100001,Harbor Lights,1,3,,,2024-01-20 18:00:00,,,,
+watch-episode-100001-1-4,100001,Harbor Lights,1,4,,,2024-01-20 18:01:30,,,,
+rewatch-episode-100001-1-1,100001,Harbor Lights,1,1,,,2025-02-01 22:00:00,,,,
+watch-episode-100001-2-1,100001,Harbor Lights,,,2,1,2024-03-02 20:00:00,season,,,
+user-series-100002,100002,Quiet Orchard (2019),,,,,2024-02-10 09:00:00,,false,true,false
+user-series-100003,100003,"Signal, Lost",,,,,2023-11-01 10:00:00,,true,false,true
+watch-episode-100004-1-1,100004,The Long Field,1,1,,,2023-06-01 20:00:00,,,,
+user-series-100004,100004,The Long Field,,,,,2023-08-01 20:00:00,,true,false,true

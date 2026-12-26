@@ -1,0 +1,38 @@
+{
+  "name": "tvtime-export-inspector",
+  "version": "1.0.0",
+  "description": "Inspect and convert TV Time GDPR and app exports (ZIP, CSV, JSON) with zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Oleksii Gapchenko",
+  "bin": {
+    "tvtime-inspect": "bin/tvtime-inspect.mjs"
+  },
+  "exports": {
+    ".": "./src/parser.mjs",
+    "./zip": "./src/zip.mjs",
+    "./csv": "./src/csv.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "tvtime",
+    "tv-time",
+    "gdpr",
+    "export",
+    "csv",
+    "zip",
+    "media-tracker"
+  ]
+}

@@ -1,0 +1,8 @@
+uuid,imdb_id,title,year,is_watched,watched_at
+a1b2c3d4-0001,,Paper Moonrise,2011,true,2022-04-02 21:30:00
+a1b2c3d4-0002,,"North, by Lantern",1998,true,2023-01-15 12:00:00
+a1b2c3d4-0003,,Glass River,2005,true,2023-01-15 12:01:00
+a1b2c3d4-0004,,The Ninth Platform,2016,true,2023-01-15 12:02:00
+a1b2c3d4-0005,,Cold Orchard,2019,true,2023-01-15 12:03:00
+a1b2c3d4-0006,,Saltwater Hymn,2021,true,2023-01-15 12:04:00
+a1b2c3d4-0007,,Unreleased Draft,0001,false,
